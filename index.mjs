@@ -28,6 +28,7 @@ import akasha, {
     doHTMLAttribute
 } from 'akasharender';
 const mahabhuta = akasha.mahabhuta;
+import { hasFlag, countries } from 'country-flag-icons';
 
 export const pluginName = "@akashacms/country-flag-icons";
 
@@ -61,4 +62,11 @@ export class CountryFlagIconsPlugin extends akasha.Plugin {
 
     get config() { return this[_plugin_config]; }
 
+    hasFlag(countryCode) {
+        return hasFlag(countryCode);
+    }
+
+    countries() {
+        return countries();
+    }
 }
