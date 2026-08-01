@@ -28,7 +28,7 @@ import akasha, {
     doHTMLAttribute
 } from 'akasharender';
 const mahabhuta = akasha.mahabhuta;
-import { hasFlag, countries } from 'country-flag-icons';
+import { hasFlag, countries /*, getUnicodeFlagIcon */ } from 'country-flag-icons';
 
 export const pluginName = "@akashacms/country-flag-icons";
 
@@ -69,4 +69,8 @@ export class CountryFlagIconsPlugin extends akasha.Plugin {
     countries() {
         return countries();
     }
+
+    // getUnicodeFlagIcon(countryCode) {
+    //     return getUnicodeFlagIcon(countryCode);
+    // }
 }
